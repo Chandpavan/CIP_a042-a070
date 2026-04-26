@@ -1,0 +1,101 @@
+{
+    "intents": [
+        {
+            "tag": "greetings",
+            "patterns": [
+                "hi", "hello", "hey", "hola", "greetings", "good morning", "good afternoon", "good evening", 
+                "sup", "what's up", "howdy", "heyo", "hi there", "hello there", "hy", "hlo", "hiii"
+            ],
+            "responses": [
+                "Hello! Welcome to the SCSVMV Intelligence Bot. How can I assist you with the university or BIOS 2K26 today?",
+                "Hi there! What would you like to know about SCSVMV?",
+                "Greetings! I'm here to help you with campus details, events, and more. What do you need?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "bye", "goodbye", "see ya", "see you later", "catch you later", "im leaving", "gotta go", 
+                "cya", "adios", "tata", "byee", "by"
+            ],
+            "responses": [
+                "Goodbye! Have a great day!",
+                "See you later! Feel free to ask if you have more questions about SCSVMV.",
+                "Take care! See you at BIOS 2K26!"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "thanks", "thank you", "thx", "tysm", "thank u", "thanks a lot", "appreciate it", "gracias"
+            ],
+            "responses": [
+                "You're welcome! Let me know if you need anything else.",
+                "Glad I could help!",
+                "Anytime! Feel free to ask more questions."
+            ]
+        },
+        {
+            "tag": "bot_identity",
+            "patterns": [
+                "who are you", "what are you", "are you a bot", "are you human", "what is your name", 
+                "who made you", "who developed you", "who created you"
+            ],
+            "responses": [
+                "I am the SCSVMV Intelligence Assistant, a chatbot designed to help you navigate the university, learn about faculty, and explore the BIOS 2K26 events! I was developed by the creative minds at SCSVMV.",
+                "I'm an AI assistant created specifically for SCSVMV and the BIOS 2K26 symposium. I'm here to help you!"
+            ]
+        },
+        {
+            "tag": "capabilities",
+            "patterns": [
+                "what can you do", "how can you help", "what do you know", "help me", "features", "what are your skills", 
+                "can you help me", "what is your purpose"
+            ],
+            "responses": [
+                "I can tell you about SCSVMV campus locations, faculty details for CSE, MECH, and ECE, placement records, fee structures, and all the exciting events at BIOS 2K26!",
+                "I am equipped to answer questions about SCSVMV University, including department HODs, campus navigation, BIOS 2K26 symposium events, and placement statistics."
+            ]
+        },
+        {
+            "tag": "typos_faculty",
+            "patterns": [
+                "faculti", "faclty", "professrs", "profs", "teechers", "lecturers", "staffs", "hods", "heeed of department",
+                "cse faclty", "ece faclty", "mech faclty", "who teach", "whos the hod", "hod of cs", "hod of ec", "hod of mech"
+            ],
+            "responses": [
+                "I can help with faculty details! Just ask me specifically about CSE, MECH, or ECE faculty or HODs, like 'Tell me about CSE faculty' or 'Who is the HOD of ECE?'."
+            ]
+        },
+        {
+            "tag": "typos_placement",
+            "patterns": [
+                "placements", "placment", "placemnts", "jobs", "job offers", "campus interview", "interviews", "recruiters", 
+                "cmpanies visiting", "highest salary", "avg pkg", "highest pkg", "placement stats"
+            ],
+            "responses": [
+                "We have great placement records! Top recruiters include Wipro, TCS, Cognizant, and Accenture. Students have secured excellent packages. Ask me about 'placement salary' or 'companies visiting' for more info!"
+            ]
+        },
+        {
+            "tag": "typos_events",
+            "patterns": [
+                "evnts", "symposium", "bios", "bios2k26", "bios 26", "tech fest", "culturals", "competitions", 
+                "games", "promptwars", "arcaderush", "mindsweeper", "siliconspar", "techtank", "pixelperfect"
+            ],
+            "responses": [
+                "BIOS 2K26 is our 19th National Level Technical Symposium! It features events like Prompt Wars, Arcade Rush, Mind Sweeper, Silicon Spar, Tech Tank, and Pixel Perfect. Ask me about any specific event!"
+            ]
+        },
+        {
+            "tag": "typos_fees",
+            "patterns": [
+                "fees", "fes", "feees", "cost", "how much", "tuition", "tution", "price", "scholrship", "scolarship", 
+                "scholarships", "financial aid", "btech fees", "engineering fees", "degree fees"
+            ],
+            "responses": [
+                "I can provide information on engineering fees, degree fees, and scholarship eligibility! Just ask specifically, like 'What are the engineering fees?' or 'Am I eligible for a scholarship?'."
+            ]
+        }
+    ]
+}

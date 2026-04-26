@@ -1,0 +1,108 @@
+{
+    "intents": [
+        {
+            "tag": "event_prompt_wars",
+            "patterns": [
+                "What is Prompt Wars?",
+                "Details of Prompt Wars in BIOS",
+                "Tell me about Prompt Wars",
+                "How to participate in Prompt Wars?",
+                "Rules for Prompt Wars BIOS 2K26"
+            ],
+            "responses": [
+                "Prompt Wars is a AI Prompt Engineering challenge hosted as part of BIOS 2K26. It's the perfect stage for tech innovators."
+            ]
+        },
+        {
+            "tag": "event_arcade_rush",
+            "patterns": [
+                "What is Arcade Rush?",
+                "Details of Arcade Rush in BIOS",
+                "Tell me about Arcade Rush",
+                "How to participate in Arcade Rush?",
+                "Rules for Arcade Rush BIOS 2K26"
+            ],
+            "responses": [
+                "Arcade Rush is a Mini-game development and coding battle hosted as part of BIOS 2K26. It's the perfect stage for tech innovators."
+            ]
+        },
+        {
+            "tag": "event_mind_sweeper",
+            "patterns": [
+                "What is Mind Sweeper?",
+                "Details of Mind Sweeper in BIOS",
+                "Tell me about Mind Sweeper",
+                "How to participate in Mind Sweeper?",
+                "Rules for Mind Sweeper BIOS 2K26"
+            ],
+            "responses": [
+                "Mind Sweeper is a Ultimate technical trivia and logic quiz hosted as part of BIOS 2K26. It's the perfect stage for tech innovators."
+            ]
+        },
+        {
+            "tag": "event_silicon_spar",
+            "patterns": [
+                "What is Silicon Spar?",
+                "Details of Silicon Spar in BIOS",
+                "Tell me about Silicon Spar",
+                "How to participate in Silicon Spar?",
+                "Rules for Silicon Spar BIOS 2K26"
+            ],
+            "responses": [
+                "Silicon Spar is a Technical debate on trending stacks hosted as part of BIOS 2K26. It's the perfect stage for tech innovators."
+            ]
+        },
+        {
+            "tag": "event_pixel_perfect",
+            "patterns": [
+                "What is Pixel Perfect?",
+                "Details of Pixel Perfect in BIOS",
+                "Tell me about Pixel Perfect",
+                "How to participate in Pixel Perfect?",
+                "Rules for Pixel Perfect BIOS 2K26"
+            ],
+            "responses": [
+                "Pixel Perfect is a UI/UX and Web Mockup design hosted as part of BIOS 2K26. It's the perfect stage for tech innovators."
+            ]
+        },
+        {
+            "tag": "event_tech_tank",
+            "patterns": [
+                "What is Tech Tank?",
+                "Details of Tech Tank in BIOS",
+                "Tell me about Tech Tank",
+                "How to participate in Tech Tank?",
+                "Rules for Tech Tank BIOS 2K26"
+            ],
+            "responses": [
+                "Tech Tank is a Product pitching and business logic hosted as part of BIOS 2K26. It's the perfect stage for tech innovators."
+            ]
+        },
+        {
+            "tag": "bios_general",
+            "patterns": [
+                "When is BIOS 2K26?",
+                "What is BIOS?",
+                "SCSVMV technical symposium",
+                "List of BIOS events",
+                "symposium details"
+            ],
+            "responses": [
+                "BIOS (Brilliant Ideas of Students) is our premier National Level Technical Symposium. BIOS 2K26 features over 20+ events including Prompt Wars and Arcade Rush."
+            ]
+        },
+        {
+            "tag": "other_college_events",
+            "patterns": [
+                "What is KANFAIR?",
+                "VIDYUNT YANTRA details",
+                "Commerce fests",
+                "SCSVMV cultural festivals",
+                "Pongal at college"
+            ],
+            "responses": [
+                "SCSVMV hosts several department fests like KANFAIR (Department of Management Studies) and VIDYUNT YANTRA 2K25/2K26. We also celebrate Ugadi Celebrations, Pongal Celebration with great energy."
+            ]
+        }
+    ]
+}

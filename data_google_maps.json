@@ -1,0 +1,55 @@
+{
+    "intents": [
+        {
+            "tag": "google_maps_general",
+            "patterns": [
+                "Show me the university map", "Where is SCSVMV located?", "Google maps link for university",
+                "Campus map", "How to reach the university?", "Directions to SCSVMV", "University location on map",
+                "map of the university", "campus layout google maps", "where is the university?"
+            ],
+            "responses": [
+                "Here is the official Google Maps location of SCSVMV University. You can use this for navigation: https://maps.app.goo.gl/oq3ELC5hSnH3ktRv7"
+            ]
+        },
+        {
+            "tag": "location_cse",
+            "patterns": [
+                "Where is the CSE department?", "CSE block location", "Show me the way to CSE", "directions to cse", 
+                "computer science block address", "how to find cse department?", "location of computer science block"
+            ],
+            "responses": [
+                "The CSE Department is located in the Computer Science Block. You can find it here on Google Maps: https://maps.app.goo.gl/ApZUUBHauRSwpby48"
+            ]
+        },
+        {
+            "tag": "location_ece",
+            "patterns": [
+                "Where is the ECE department?", "ECE block location", "Show me the way to ECE", "directions to ece",
+                "electronics department location", "how to find ece block?", "location of electronics and communication"
+            ],
+            "responses": [
+                "The ECE Department is located near the Canteen area. Here is the Google Maps location: https://maps.app.goo.gl/j3u3SB6Pi3uHjKwq5"
+            ]
+        },
+        {
+            "tag": "location_mech",
+            "patterns": [
+                "Where is the Mechanical department?", "Mech block location", "Show me the way to Mech", "directions to mechanical",
+                "how to find mechanical engineering block?", "mechanical department location address"
+            ],
+            "responses": [
+                "The Mechanical Engineering Block is located here: https://maps.app.goo.gl/aCpEpXBcGZVPPq1v5"
+            ]
+        },
+        {
+            "tag": "location_library",
+            "patterns": [
+                "Where is the Library?", "How to go to the Library?", "Library location", "International library map",
+                "reading room location on map", "where is central library?"
+            ],
+            "responses": [
+                "The International Library is centrally located. Here is the Google Maps link: https://maps.app.goo.gl/iFejw5rJEbLTQLF68"
+            ]
+        }
+    ]
+}

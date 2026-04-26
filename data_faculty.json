@@ -1,0 +1,96 @@
+{
+    "intents": [
+        {
+            "tag": "faculty_cse_list",
+            "patterns": [
+                "List all faculty in CSE", "Who are the CSE professors?", "CSE department staff", "Full faculty list of CSE",
+                "Who teaches in Computer Science department?", "Names of all CSE teachers", "Can I see CSE faculty list?",
+                "Give me the names of CSE staff", "List out cse faculty", "cse professors name list", "staff of computer science"
+            ],
+            "responses": [
+                "The CSE faculty members at SCSVMV include:\n1. Prof. Dr. R. Vasanth Kumar Mehta (Pro Vice-Chancellor)\n2. Dr. K. Balachandran (Professor & Director CAC)\n3. Dr. M. Senthil Kumaran (HOD)\n4. Dr. P. Shanmugapriya (Assoc HOD)\n5. Dr. R. Sivaramakrishnan (Asst Prof) - AI & ML, IoT\n6. Dr. V. Geetha (Asst Prof)\n7. Dr. C.K. Gomathy (Asst Prof)\n8. Mr. E. Sankar (Asst Prof)\n9. Mr. R. Manickavasagam (Asst Prof)\n10. Dr. M. Saraswathi (Asst Prof)\n11. Dr. D. Thamaraiselvi (Asst Prof)\n12. Dr. V. Nirmala (Asst Prof)\n13. Mrs. D. Gayathri (Asst Prof) - DBMS, Augmented Reality (AR) and Virtual Reality (VR)"
+            ]
+        },
+        {
+            "tag": "faculty_ece_list",
+            "patterns": [
+                "List all faculty in ECE", "Who are the ECE professors?", "ECE department staff", "Full faculty list of ECE",
+                "Names of all ECE teachers", "ece faculty list", "staff of ece department", "list out ece staff",
+                "Who are the teachers in ece?"
+            ],
+            "responses": [
+                "The ECE faculty members at SCSVMV include:\n1. Dr. G. Senthil Kumar (HOD)\n2. Mr. R. Viswanath (Assoc Prof)\n3. Dr. P. Venkatesan (Assoc Prof)\n4. Dr. S. Om Kumar (Assoc Prof)\n5. Dr. R. Jayalakshmi (Asst Prof)\n6. Dr. V. Jayapradha (Asst Prof)\n7. Dr. S. Selvakumar (Asst Prof)\n8. Dr. J. Vinothkumar (Asst Prof)\n9. Mrs. M.A. Archana (Asst Prof)\n10. Mr. B. Chandrasekaran (Asst Prof)"
+            ]
+        },
+        {
+            "tag": "faculty_mech_list",
+            "patterns": [
+                "List all faculty in Mechanical", "Who are the Mech professors?", "Mechanical department staff", "Full faculty list of Mech",
+                "mech faculty list", "mechanical engineering staff list", "list out mech professors", "Who teaches in mechanical?"
+            ],
+            "responses": [
+                "The Mechanical Engineering faculty members at SCSVMV include:\n1. Dr. G. Sriram (Professor & Registrar)\n2. Dr. S. Arumugam (HOD)\n3. Dr. T. Raj Mohan (Assoc Prof)\n4. Dr. K. Venkatesh (Assoc Prof)\n5. Dr. A. Nandhakumar (Asst Prof)\n6. Dr. R. Vinayagamoorthy (Asst Prof)\n7. Dr. D. Vijayan (Asst Prof)\n8. Dr. S.D. Sathishkumar (Asst Prof)\n9. Dr. P. Vithya (Asst Prof)\n10. Mr. K. Karthikeyan (Asst Prof)"
+            ]
+        },
+        {
+            "tag": "faculty_individual_search",
+            "patterns": [
+                "Dr. M. Senthil Kumaran", "Senthil Kumaran details", "Dr. P. Shanmugapriya", "Shanmugapriya details",
+                "Dr. C.K. Gomathy", "Gomathy details", "Mr. E. Sankar", "Sankar details", "Mrs. D. Gayathri",
+                "Dr. G. Senthil Kumar", "Dr. P. Venkatesan", "Dr. S. Om Kumar", "Dr. S. Arumugam", "Dr. T. Raj Mohan",
+                "Who teaches Cloud Computing?", "Who specializes in IoT?", "Who is the expert in VLSI?",
+                "Who teaches Signal Processing?", "Who is the expert in Thermal Engineering?", "Who teaches Robotics?",
+                "Dr. R. Sivaramakrishnan", "Sivaramakrishnan details", "Who specializes in Embedded and IoT?",
+                "Mrs. D. Gayathri", "Who teaches DBMS?", "Who is the expert in AR and VR?"
+            ],
+            "responses": [
+                "You can search for specific faculty members by name or specialization. For example, Dr. M. Senthil Kumaran (HOD CSE) specializes in AI and ML. Dr. G. Senthil Kumar (HOD ECE) specializes in VLSI. Mr. K. Karthikeyan (Asst Prof Mech) specializes in Robotics."
+            ]
+        },
+        {
+            "tag": "bios_events",
+            "patterns": [
+                "What are BIOS 2K26 events?", "List of symposium activities", "What is Arcade Rush?", "Tell me about Prompt Wars"
+            ],
+            "responses": [
+                "BIOS 2K26 features: Prompt Wars (AI Prompt Engineering), Arcade Rush (Mini-game development), Mind Sweeper (Tech Trivia), Silicon Spar (Tech Debate), Tech Tank (Product Pitching), Pixel Perfect (UI/UX Design). It is the 19th National Level Technical Symposium."
+            ]
+        },
+        {
+            "tag": "placements_info",
+            "patterns": [
+                "Which companies visit SCSVMV?", "Recent placement records", "Placement success 2022-2024",
+                "Tell me about placements", "Job opportunities in SCSVMV", "Placement percentage", "Highest package",
+                "Which companies come for recruitment?", "Are there good placements here?"
+            ],
+            "responses": [
+                "Top recruiters include Wipro, TCS, Cognizant, Accenture, Hyundai Mobis. Our students have secured excellent packages in 2024."
+            ]
+        },
+        {
+            "tag": "faculty_eee_list",
+            "patterns": ["EEE faculty", "Who teaches in EEE?", "EEE department staff", "List of EEE professors", "Electrical engineering staff"],
+            "responses": ["The EEE faculty members at SCSVMV include:\n1. Dr. M. Rathinakumar (Professor)\n2. Dr. N. Ashokkumar (HOD i/c)\n3. Dr. S. Sentamil Selvan (Assoc Prof)\n4. Dr. R. Malathi (Assoc Prof)\n5. Dr. B. Kandavel (Asst Prof)\n6. Dr. K. Anisha (Asst Prof)\n7. Mr. M. Mahendran (Asst Prof)\n8. Dr. R. Karthikeyan (Asst Prof)\n9. Dr. S. Raja (Asst Prof)\n10. Dr. S. Lavanya (Asst Prof)"]
+        },
+        {
+            "tag": "faculty_civil_list",
+            "patterns": ["Civil faculty", "Who teaches in Civil Engineering?", "Civil department staff", "List of Civil professors", "Structural engineering staff"],
+            "responses": ["The Civil Engineering faculty members at SCSVMV include:\n1. Dr. G. Kesavan (HOD i/c)\n2. Dr. R. Sumathi (Asst Prof)\n3. Dr. P. Meenakshi (Asst Prof)\n4. Dr. M. Sureshkumar (Asst Prof)\n5. Mr. V. Johnsundarraj (Asst Prof)\n6. Mr. M. Dinesh (Asst Prof)\n7. Mr. K. Vasu (Asst Prof)\n8. Mrs. P. Punitha (Asst Prof)"]
+        },
+        {
+            "tag": "faculty_mca_bca_list",
+            "patterns": ["MCA faculty", "BCA faculty", "Who teaches in Computer Applications?", "MCA department staff", "staff of BCA"],
+            "responses": ["The Computer Applications (MCA/BCA) faculty members at SCSVMV include:\n1. Dr. V. Ramesh (HOD)\n2. Dr. N.R. Ananthanarayan (Assoc Prof)\n3. Dr. S. Prakasam (Assoc Prof)\n4. Dr. T. Nirmal Raj (Asst Prof)\n5. Mrs. P. Bhuvaneswari (Asst Prof)\n6. Dr. U. Vageeswari (Asst Prof)\n7. Mr. J. Seetharaman (Asst Prof)\n8. Mr. R. Saravanan (Asst Prof)"]
+        },
+        {
+            "tag": "faculty_mba_list",
+            "patterns": ["MBA faculty", "Management faculty", "Who teaches in MBA?", "MBA department staff", "staff of management studies"],
+            "responses": ["The Management Studies (MBA) faculty members at SCSVMV include:\n1. Dr. M.S. Ramarathnam (HOD)\n2. Dr. B. Balaji Srinivasan (Assoc Prof)\n3. Mrs. V.S. Jayarani (Assoc Prof)\n4. Dr. R. Jayaraman (Asst Prof)\n5. Dr. A. Vanitha (Asst Prof)\n6. Dr. Sweta Shrivastava (Asst Prof)"]
+        },
+        {
+            "tag": "faculty_others_list",
+            "patterns": ["Science faculty", "Law faculty", "Physics faculty", "Chemistry faculty", "Maths faculty", "English faculty", "Sanskrit faculty", "Commerce faculty"],
+            "responses": ["Other Department Faculty at SCSVMV:\n- Physics: Dr. K. Venkatramanan (Dean), Dr. M. Sundarrajan (Head)\n- Chemistry: Dr. K. Sivakumar, Mr. V. Santhanam (Head)\n- Mathematics: Dr. T. Venugopal, Dr. Konda Srinivasa Rao (Head)\n- Law: Prof. Dr. Nirmala Kumari K (Dean)\n- English: Dr. A. Mathini (Head)\n- Sanskrit: Dr. Debajyoti Jena (Head)\n- Commerce: Dr. J. Santhi (Head)"]
+        }
+    ]
+}

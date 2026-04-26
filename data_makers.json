@@ -1,0 +1,15 @@
+{
+    "intents": [
+        {
+            "tag": "makers",
+            "patterns": [
+                "Who made you?", "Who developed this chatbot?", "Who are the creators?", "Who built this?",
+                "makers detail", "developers of this app", "credit", "who is the author?",
+                "Polisetti Pavan Chand", "Kante Dedeepya"
+            ],
+            "responses": [
+                "This College Query Companion was developed with ❤️ by Polisetti Pavan Chand and Kante Dedeepya."
+            ]
+        }
+    ]
+}

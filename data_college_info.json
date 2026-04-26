@@ -1,0 +1,79 @@
+{
+    "intents": [
+        {
+            "tag": "college_history",
+            "patterns": [
+                "Tell me about the history of SCSVMV", "When was the college founded?", "Who established Kanchi University?",
+                "Vision of the university", "Founding year of SCSVMV", "History of Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya",
+                "Why was this university created?", "Historical background of Enathur campus", "Who are the founders?"
+            ],
+            "responses": [
+                "SCSVMV (Kanchi University) was established in 1993 with the blessings of Pujyasri Jayendra Saraswathi Swamiji. Its vision is to restore Kanchipuram's glory as a 'Ghatikasthanam' (center of learning) by blending tradition with modern technology. It spans 50 acres in Enathur."
+            ]
+        },
+        {
+            "tag": "college_achievements",
+            "patterns": [
+                "What are the achievements of SCSVMV?", "Major milestones of the college", "SCSVMV awards and recognition",
+                "Is the college good?", "Achievements in 2023 2024", "National level honors for the college",
+                "What has the university accomplished?", "Recent success stories"
+            ],
+            "responses": [
+                "SCSVMV has many achievements: It is NAAC 'A' accredited, ranked in the 151-200 band in NIRF 2023, and was recently honored by IIT Madras for its contributions to technical education. We have strong placements in TCS, Cognizant, and Nokia."
+            ]
+        },
+        {
+            "tag": "college_accreditation",
+            "patterns": [
+                "What is the NAAC grade of SCSVMV?", "Is the college accredited?", "UGC status of Kanchi University",
+                "Is it an ISO certified university?", "NIRF ranking of SCSVMV", "Recognition of the college",
+                "Category 1 Deemed University details"
+            ],
+            "responses": [
+                "SCSVMV is accredited with an 'A' grade by NAAC and is an ISO 9001:2015 certified institution. It is recognized as a Category-I Deemed to be University by the UGC."
+            ]
+        },
+        {
+            "tag": "research_grants",
+            "patterns": [
+                "Tell me about research grants in SCSVMV", "Does the college get funding for research?", "MeitY and DST grants",
+                "Yukti Prasarana Kendram funding", "Research budget of the university", "Who funds research at Kanchi University?"
+            ],
+            "responses": [
+                "The university receives significant research funding, including ₹31.22 Lakhs from CCRAS for Ayurveda research and ₹18 Lakhs from the Ministry of Education for Indian Knowledge Systems (Yukti Prasarana Kendram)."
+            ]
+        },
+        {
+            "tag": "global_collaborations",
+            "patterns": [
+                "Does SCSVMV have MoUs with industries?", "Collaboration with IIT Madras", "TCS partnership for CSBS",
+                "Partnership with Nokia", "Global collaborations of Kanchi University", "Industrial tie ups",
+                "eMudhra limited collaboration"
+            ],
+            "responses": [
+                "SCSVMV has strategic collaborations with IIT Madras (2024), TCS for the B.Tech CSBS program, Nokia for networking, and eMudhra for skill development."
+            ]
+        },
+        {
+            "tag": "infrastructure_highlights",
+            "patterns": [
+                "Tell me about college infrastructure", "Library details", "Is there a medical center?", "Wellness center in SCSVMV",
+                "Hostel facilities", "IT and Wi-Fi facilities", "Sports complex info", "Internet speed in campus",
+                "NKN connectivity"
+            ],
+            "responses": [
+                "The campus features the Sri Chandrasekharendra Saraswathi International Library (4,640 sq.mtr), the Sri Jayendra Saraswathi Wellness Center with advanced diagnostic tools, and 1 GB internet connectivity via the National Knowledge Network (NKN)."
+            ]
+        },
+        {
+            "tag": "notable_alumni",
+            "patterns": [
+                "Who are the notable alumni of SCSVMV?", "Success stories of old students", "Famous people from Kanchi University",
+                "Alumni portal details", "Where are SCSVMV graduates working?"
+            ],
+            "responses": [
+                "Notable alumni include Dr. K.P.V. Ramana Kumar (Dean, FMS), Smt. Jyotsna Rani Patraw (Deputy Collector), and many leaders in top MNCs like TCS, Wipro, and Cognizant."
+            ]
+        }
+    ]
+}
